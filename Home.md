@@ -6,7 +6,7 @@ and start the application by entering `npm start`
 
 # How to Use CodeMeow.
 ## Submit your code
-You can start typing code in the text field at the bottom of the page. Submit your code by either pressing the `send button` or `ctrl+enter`.
+You can start typing code in the text field at the bottom of the page. Submit your code by either pressing the _send button_ or _ctrl+enter_.
 
 Note: Please submit code blocks like if-statements or loops as one whole code snippet.
 
