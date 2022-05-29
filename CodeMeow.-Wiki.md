@@ -26,12 +26,12 @@ If you defined some output in your code (e.g., with `print()`), it will be displ
 ### Edit Statements
 You can edit individual statements by simply clicking on a node and directly changing the values. The changes will then be submitted when pressing the _save_-button 
 
-<img src="https://github.com/TheCodingKittens/CK-UI/blob/main/img/edit.png" width=300>
+<img src="https://github.com/TheCodingKittens/CK-UI/blob/main/img/edit.png" width=150>
 
 ### Rearrange Code Nodes
 Press the three dots in the bottom right of any wrapper and click on _rearrange nodes_ to swap its position with another wrapper. 
 
-<img src="https://github.com/TheCodingKittens/CK-UI/blob/main/img/node-menu.png" width=300>
+<img src="https://github.com/TheCodingKittens/CK-UI/blob/main/img/node-menu.png" width=150>
 
 Then select the node you want swap with and confirm by pressing _swap_.
 
