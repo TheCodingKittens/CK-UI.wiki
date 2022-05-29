@@ -8,7 +8,7 @@ and start the application by entering `npm start`
 ## Submit your code
 You can start typing code in the text field at the bottom of the page. Submit your code by either pressing the `send button` or `ctrl+enter`.
 
-Note: Please submit code blocks like if-statements or loops as one group.
+Note: Please submit code blocks like if-statements or loops as one whole code snippet.
 
 ## View Your Code
 You can see your submitted code displayed by nodes. These nodes will always wrap your submitted code in a wrapper node and display the individual statements as separate nodes inside this wrapper. 
@@ -16,6 +16,8 @@ You can see your submitted code displayed by nodes. These nodes will always wrap
 Whenever you define a variable you will be able to see its state in the _Variables_ section of the wrappers. This section is clickable and opens a more detailed view of all the variables you defined. 
 
 If you assigned a more complicated data structure to a variable, you are able to view its contents by clicking the variable chip directly.
+
+If you defined some output in your code (e.g., with `print()`), it will be displayed in the _Output_ section after submission.
 
 ## Edit or Delete Your Code
 ### Edit Statements
