@@ -55,4 +55,4 @@ To visualize our code graphs we use the [reaflow](https://github.com/reaviz/reaf
 
 For syntax highlighting, we made use of two different libraries: [react-syntax-hightlighter](https://github.com/react-syntax-highlighter/react-syntax-highlighter) was used for highlighting code in nodes and the [react-textarea-code-editor](https://github.com/uiwjs/react-textarea-code-editor) was used for hightlighting input in the text field.
 
-For communication, we worked with [axios](https://github.com/axios/axios).
+For communicating with the backend, we worked with [axios](https://github.com/axios/axios).
