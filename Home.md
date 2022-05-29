@@ -20,8 +20,12 @@ If you assigned a more complicated data structure to a variable, you are able to
 If you defined some output in your code (e.g., with `print()`), it will be displayed in the _Output_ section after submission.
 
 ## Edit or Delete Your Code
+
 ### Edit Statements
+You can edit individual statements by simply clicking on a node and directly changing the values. The changes will then be submitted when pressing the ... button 
 
 ### Rearrange Code Nodes
+Press the three dots in the bottom right of any wrapper and click on ... to swap its position with another wrapper. 
 
 ### Delete Code Nodes
+Press the three dots in the bottom right of any wrapper and click on ... to delete the entire selected wrapper node.
