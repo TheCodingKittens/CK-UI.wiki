@@ -30,5 +30,5 @@ Press the three dots in the bottom right of any wrapper and click on _rearrange 
 ### Delete Code Nodes
 Press the three dots in the bottom right of any wrapper and click on _delete node_ to delete the entire selected wrapper node.
 
-# Export Your Code
+## Export Your Code
 You can export a converted python file of your code by clicking on the _download_-button on the top right of the page.
