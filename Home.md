@@ -13,19 +13,22 @@ Note: Please submit code blocks like if-statements or loops as one whole code sn
 ## View Your Code
 You can see your submitted code displayed by nodes. These nodes will always wrap your submitted code in a wrapper node and display the individual statements as separate nodes inside this wrapper. 
 
-Whenever you define a variable you will be able to see its state in the _Variables_ section of the wrappers. This section is clickable and opens a more detailed view of all the variables you defined. 
+Whenever you define a variable you will be able to see its state in the _Variables_-section of the wrappers. This section is clickable and opens a more detailed view of all the variables you defined. 
 
 If you assigned a more complicated data structure to a variable, you are able to view its contents by clicking the variable chip directly.
 
-If you defined some output in your code (e.g., with `print()`), it will be displayed in the _Output_ section after submission.
+If you defined some output in your code (e.g., with `print()`), it will be displayed in the _Output_-section after submission.
 
 ## Edit or Delete Your Code
 
 ### Edit Statements
-You can edit individual statements by simply clicking on a node and directly changing the values. The changes will then be submitted when pressing the ... button 
+You can edit individual statements by simply clicking on a node and directly changing the values. The changes will then be submitted when pressing the _save_-button 
 
 ### Rearrange Code Nodes
-Press the three dots in the bottom right of any wrapper and click on ... to swap its position with another wrapper. 
+Press the three dots in the bottom right of any wrapper and click on _rearrange nodes_ to swap its position with another wrapper. 
 
 ### Delete Code Nodes
-Press the three dots in the bottom right of any wrapper and click on ... to delete the entire selected wrapper node.
+Press the three dots in the bottom right of any wrapper and click on _delete node_ to delete the entire selected wrapper node.
+
+# Export Your Code
+You can export a converted python file of your code by clicking on the _download_-button on the top right of the page.
