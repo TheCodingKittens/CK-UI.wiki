@@ -37,3 +37,12 @@ Click on the _delete all nodes_-button (depicted as a moving list) to clear all 
 
 ## Export Your Code
 You can export a converted python file of your code by clicking on the _download_-button on the top right of the page.
+
+# Used Technologies
+We use the [React](https://github.com/facebook/react) framework with [material ui](https://github.com/mui) components.
+ 
+To visualize our code graphs we use the [reaflow](https://github.com/reaviz/reaflow) library.
+
+For syntax highlighting, we made use of two different libraries: [react-syntax-hightlighter](https://github.com/react-syntax-highlighter/react-syntax-highlighter) was used for highlighting code in nodes and the [react-textarea-code-editor](https://github.com/uiwjs/react-textarea-code-editor) was used for hightlighting input in the text field.
+
+For communication, we worked with [FastAPI](https://github.com/tiangolo/fastapi).
