@@ -1,3 +1,7 @@
-Welcome to the CK-UI wiki!
+Welcome to the CodeMeow. wiki! We hope you have a purrfect experience.
 
-The Coding Kittens UI is a Reactjs application! 
+# Start the Frontend
+Install all dependencies with `npm install`
+And start the application by entering `npm start`
+
+# How to Use CodeMeow.
