@@ -35,7 +35,7 @@ Press the three dots in the bottom right of any wrapper and click on _rearrange 
 
 Then select the node you want swap with and confirm by pressing _swap_.
 
-<img src="https://github.com/TheCodingKittens/CK-UI/blob/main/img/swap-nodes.png" width=350>
+<img src="https://github.com/TheCodingKittens/CK-UI/blob/main/img/swap-nodes.png" width=400>
 
 ### Delete Code Nodes
 Press the three dots in the bottom right of any wrapper and click on _delete node_ to delete the entire selected wrapper node.
@@ -46,7 +46,7 @@ Click on the _delete all nodes_-button (depicted as a moving list) to clear all 
 ## Export Your Code
 You can export a converted python file of your code by clicking on the _download_-button on the top right of the page.
 
-<img src="https://github.com/TheCodingKittens/CK-UI/blob/main/img/option-buttons.png" width=300>
+<img src="https://github.com/TheCodingKittens/CK-UI/blob/main/img/option-buttons.png" width=200>
 
 # Used Technologies
 We use the [React](https://github.com/facebook/react) framework with [material ui](https://github.com/mui) components.
