@@ -19,7 +19,7 @@ If you assigned a more complicated data structure to a variable, you are able to
 
 If you defined some output in your code (e.g., with `print()`), it will be displayed in the _Output_-section after submission.
 
-![image of wrapper](https://github.com/TheCodingKittens/CK-UI/blob/main/img/wrapper-node.png)
+![image of wrapper](https://github.com/TheCodingKittens/CK-UI/blob/main/img/wrapper-node.png | width=150)
 
 ## Edit or Delete Your Code
 
